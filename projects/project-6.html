@@ -5,6 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rolling Stock Optimisation — Lukas Egkher</title>
+<meta name="description" content="Master's thesis with DSB: a mixed-integer optimisation model for assigning rolling stock to a railway timetable.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rolling Stock Optimisation — Lukas Egkher">
+<meta property="og:description" content="Master's thesis with DSB: a mixed-integer optimisation model for assigning rolling stock to a railway timetable.">
+<meta property="og:url" content="https://lukasegkher22.github.io/LukasEgkher/projects/project-6.html">
+<meta property="og:image" content="https://lukasegkher22.github.io/LukasEgkher/projects/files/RollingStock_diagram.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%233B6E64'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-size='13' text-anchor='middle' fill='%23F5F3EB'%3EL/E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -98,6 +105,27 @@
         operational constraints changes the resulting allocation and can
         require substantially larger optimisation models.
       </p>
+
+      <figure style="margin: 24px 0;">
+        <img
+          src="files/RollingStock_diagram.png"
+          alt="Time-distance diagram of one day between Copenhagen Airport and Aalborg, with the routes of three train units highlighted among all other trips"
+          width="1600"
+          height="1000"
+          style="
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--rule);
+            border-radius: 4px;
+            display: block;
+          "
+        >
+        <figcaption style="margin-top: 8px; font-family: var(--font-mono); font-size: 12.5px; color: var(--ink-soft);">
+          One day in the model's solution, from Copenhagen Airport to Aalborg.
+          Each coloured line follows one train unit through its day; the grey
+          lines are the trips of all other units on this route.
+        </figcaption>
+      </figure>
 
       <h2>Thesis</h2>
       <p>

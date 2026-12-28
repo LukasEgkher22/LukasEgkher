@@ -4,7 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lukas Egkher — Portfolio</title>
-<meta name="description" content="Software developer portfolio — projects, skills and contact.">
+<meta name="description" content="Lukas Egkher: software developer with an MSc in Autonomous Systems from DTU. Projects in optimisation, machine learning and web development.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lukas Egkher — Portfolio">
+<meta property="og:description" content="Lukas Egkher: software developer with an MSc in Autonomous Systems from DTU. Projects in optimisation, machine learning and web development.">
+<meta property="og:url" content="https://lukasegkher22.github.io/LukasEgkher/">
+<meta property="og:image" content="https://lukasegkher22.github.io/LukasEgkher/projects/files/GarminDashboard_fitness.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%233B6E64'/%3E%3Ctext x='16' y='21' font-family='Georgia,serif' font-size='13' text-anchor='middle' fill='%23F5F3EB'%3EL/E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -29,7 +35,7 @@
     <div class="wrap">
       <div class="hero-copy">
         <p class="eyebrow">Software developer</p>
-        <h1>I like to build tools that improve real world problems.</h1>
+        <h1>I like to build tools that solve real-world problems.</h1>
         <p class="lede">
           This page is a running catalog of things I've built — from
           university coursework to weekend experiments. Have a look
@@ -55,11 +61,28 @@
     <section class="featured-work" aria-labelledby="featured-title">
       <div class="section-head reveal">
         <h2 id="featured-title">Featured work</h2>
-        <span class="section-index">01—03</span>
+        <span class="section-index">01—04</span>
       </div>
 
       <div class="project-gallery">
-        <article class="gallery-card gallery-card--wide reveal">
+        <article class="gallery-card reveal">
+          <a href="projects/project-6.html">
+            <figure>
+              <img src="projects/files/RollingStock_diagram.png"
+                   alt="Time-distance diagram of one day between Copenhagen Airport and Aalborg, with the routes of three train units highlighted among all other trips"
+                   width="1600" height="1000">
+            </figure>
+            <div class="gallery-card__copy">
+              <div>
+                <p class="gallery-card__type">Optimisation · Master's thesis with DSB</p>
+                <h3>Rolling Stock Optimisation</h3>
+              </div>
+              <span class="gallery-card__arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="gallery-card reveal">
           <a href="projects/project-7.html">
             <figure>
               <img src="projects/files/GarminDashboard_fitness.png"
@@ -79,9 +102,9 @@
         <article class="gallery-card reveal">
           <a href="projects/project-1.html">
             <figure>
-              <img src="projects/files/MAMBA_poster.jpg"
+              <img src="projects/files/MAMBA_poster_web.jpg"
                    alt="MAMBA for electronic health record classification project poster"
-                   width="1600" height="1132">
+                   width="1800" height="1316">
             </figure>
             <div class="gallery-card__copy">
               <div>
@@ -94,16 +117,16 @@
         </article>
 
         <article class="gallery-card reveal">
-          <a href="projects/project-3.html">
+          <a href="projects/project-8.html">
             <figure>
-              <img src="projects/files/FiberDetection_poster.jpg"
-                   alt="Project poster for 3D fiber detection and analysis"
-                   width="1600" height="1132">
+              <img src="projects/files/HejDanish_home.png"
+                   alt="HejDanish home screen with progress counters, trainers and course units"
+                   width="1365" height="905">
             </figure>
             <div class="gallery-card__copy">
               <div>
-                <p class="gallery-card__type">Computer vision · DTU</p>
-                <h3>3D Fiber Detection &amp; Analysis</h3>
+                <p class="gallery-card__type">Web app · Live</p>
+                <h3>HejDanish</h3>
               </div>
               <span class="gallery-card__arrow" aria-hidden="true">↗</span>
             </div>
@@ -112,26 +135,110 @@
       </div>
     </section>
 
-    <section class="about-grid" id="about">
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>
+        I have an MSc in Autonomous Systems from DTU and a background in
+        statistics and mathematics. I like using mathematics, optimisation
+        and code to solve problems and improve processes: taking a problem I
+        encounter, figuring out a smart solution, and turning it into
+        something that actually works.
+      </p>
+      <p>
+        I speak German (native), English (fluent) and some Danish, which I
+        practise with <a href="projects/project-8.html">my own app</a>.
+      </p>
+    </section>
+
+    <section class="about-grid" aria-label="Experience and education">
       <div>
-        <h2>About</h2>
-        <p>
-          I like using mathematics, optimisation, and code to solve problems and improve processes. 
-          I enjoy taking a problem I encounter, figuring out a smart solution, and turning it into something that actually works.
-          This site is a lightweight alternative to a static CV — every project links through to a short write-up of what I worked on and how I approached it.
-        </p>
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">May 2023 – Aug 2024</span>
+            <h3>Software developer</h3>
+            <p class="timeline__org">Management Consulting Partners</p>
+            <p>Built customised software for customers in C# and SQL, ran workshops to gather requirements, and worked on scheduling with APS and data visualisation.</p>
+          </li>
+          <li>
+            <span class="timeline__date">Apr 2022 – Dec 2023</span>
+            <h3>Study assistant</h3>
+            <p class="timeline__org">University of Natural Resources and Life Sciences</p>
+            <p>Calculations and data analysis for a research project on how debris flows affect bridges.</p>
+          </li>
+        </ol>
       </div>
       <div>
-        <h2>Tools I use</h2>
-        <ul class="skills-list">
-          <li>Python</li>
-          <li>HTML/CSS</li>
-          <li>C#</li>
-          <li>SQL</li>
-          <li>Git</li>
-          <li>Claude/Copilot</li>
-          <li>Linux</li>
-        </ul>
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__date">Sep 2024 – Aug 2026</span>
+            <h3>MSc in Autonomous Systems</h3>
+            <p class="timeline__org">DTU, Copenhagen</p>
+            <p>Thesis with DSB: <a href="projects/project-6.html">rolling stock optimisation</a>.</p>
+          </li>
+          <li>
+            <span class="timeline__date">Oct 2020 – Dec 2023</span>
+            <h3>BSc in Statistics and Mathematics in Economics</h3>
+            <p class="timeline__org">TU Wien, Vienna</p>
+            <p>Thesis: <a href="projects/project-5.html">prediction of ENSO events</a>.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Tools I use</h2>
+      <div class="tools-grid">
+        <div>
+          <h3>Languages</h3>
+          <ul class="skills-list">
+            <li>Python</li>
+            <li>C#</li>
+            <li>SQL</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>Julia</li>
+            <li>R</li>
+            <li>MATLAB</li>
+            <li>HTML/CSS</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Web &amp; data</h3>
+          <ul class="skills-list">
+            <li>React</li>
+            <li>Vite</li>
+            <li>Supabase</li>
+            <li>SQLite</li>
+            <li>Starlette</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Machine learning &amp; optimisation</h3>
+          <ul class="skills-list">
+            <li>PyTorch</li>
+            <li>OpenCV</li>
+            <li>YOLOv8</li>
+            <li>scikit-image</li>
+            <li>NumPy</li>
+            <li>Optuna</li>
+            <li>JuMP</li>
+            <li>Gurobi</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Workflow</h3>
+          <ul class="skills-list">
+            <li>Git</li>
+            <li>GitHub Actions</li>
+            <li>Playwright</li>
+            <li>Vitest</li>
+            <li>Linux</li>
+            <li>MCP</li>
+            <li>Claude/Copilot</li>
+          </ul>
+        </div>
       </div>
     </section>
 
