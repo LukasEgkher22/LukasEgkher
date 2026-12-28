@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HejDanish — Lukas Egkher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-logo" href="../index.html">Lukas Egkher</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="project-hero">
+    <div class="wrap">
+      <a class="back-link" href="../projects.html">← Back to all projects</a>
+      <h1>HejDanish</h1>
+      <p class="lede" style="max-width: 56ch; color: var(--ink-soft);">
+        A web app for learning Danish from A1 to B1. It mixes short typed
+        exercises with spaced repetition, so difficult words come back more
+        often.
+      </p>
+      <div class="project-meta">
+        <span><strong>Stack</strong>React, TypeScript, Vite, Supabase</span>
+        <span><strong>Role</strong>Personal project</span>
+        <span><strong>Status</strong>Live · 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="project-body">
+
+      <h2>Why I built it</h2>
+      <p>
+        I'm learning Danish myself and wanted something that checks my
+        answers properly, including the tricky parts such as Danish numbers
+        and <em lang="da">en</em>/<em lang="da">et</em>. The topics
+        build on books made for learning Danish, so they fit what a learner
+        needs at each level.
+      </p>
+
+      <figure style="margin: 24px 0;">
+        <img
+          src="files/HejDanish_home.png"
+          alt="HejDanish home screen with streak and word counters, buttons for the trainers and games, and a grid of Danish units"
+          width="1365"
+          height="905"
+          style="
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--rule);
+            border-radius: 4px;
+            display: block;
+          "
+        >
+        <figcaption style="margin-top: 8px; font-family: var(--font-mono); font-size: 12.5px; color: var(--ink-soft);">
+          Home screen: progress, trainers and the course units.
+        </figcaption>
+      </figure>
+
+      <h2>Practice</h2>
+      <p>
+        Answers are typed rather than picked from a list, so you have to
+        recall the word. The checker ignores case and punctuation,
+        recognises single typos and explains what was off. Many exercises
+        are generated with new words, names and numbers, so sessions don't
+        repeat.
+      </p>
+      <p>
+        Every answer updates when a word is due again, using FSRS.
+        Separate trainers cover verb forms and numbers from 0 to 9999,
+        including years and ordinals.
+      </p>
+
+      <figure style="margin: 24px 0;">
+        <img
+          src="files/HejDanish_numbers.png"
+          alt="HejDanish numbers trainer asking for the number 98 to be written in Danish, with range buttons and keys for æ, ø and å"
+          width="1365"
+          height="690"
+          style="
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--rule);
+            border-radius: 4px;
+            display: block;
+          "
+        >
+        <figcaption style="margin-top: 8px; font-family: var(--font-mono); font-size: 12.5px; color: var(--ink-soft);">
+          Numbers trainer: write any number, year or ordinal in Danish.
+        </figcaption>
+      </figure>
+
+      <h2>Games and Accounts</h2>
+      <p>
+        Players can race against the clock or play live 1v1 matches against
+        a friend, with a leaderboard for every topic. An account is
+        optional: progress is saved in the browser, and signing in syncs it
+        across devices. Row level security in Supabase keeps each user's
+        progress private.
+      </p>
+
+      <h2>Danish Helper</h2>
+      <p>
+        A small chat answers questions about grammar and vocabulary and
+        knows which unit is open. It uses Google Gemini through a Supabase
+        Edge Function, so the API key stays on the server.
+      </p>
+
+      <h2>Project Materials</h2>
+      <div class="project-links">
+        <a class="btn"
+           href="https://lukasegkher22.github.io/hejdanish/"
+           target="_blank" rel="noopener">
+          Open the app →
+        </a>
+        <a class="btn"
+           href="https://github.com/LukasEgkher22/hejdanish"
+           target="_blank" rel="noopener">
+          View on GitHub →
+        </a>
+      </div>
+      <p style="font-size: 0.95rem; color: var(--ink-soft);">
+        The app runs in any browser, with no installation. Every push is
+        tested, built and published to GitHub Pages automatically.
+      </p>
+
+      <p>
+        <a class="btn primary" href="../projects.html">← All projects</a>
+      </p>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+    <span>© 2026 Lukas Egkher</span>
+    <span>
+      <a href="mailto:lukas@egkher.at">lukas@egkher.at</a> ·
+      <a href="https://github.com/LukasEgkher22" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/lukas-egkher-991844260/" target="_blank" rel="noopener">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stille — Lukas Egkher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-logo" href="../index.html">Lukas Egkher</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="project-hero">
+    <div class="wrap">
+      <a class="back-link" href="../projects.html">← Back to all projects</a>
+      <h1>Stille</h1>
+      <p class="lede" style="max-width: 56ch; color: var(--ink-soft);">
+        A browser extension and userscript that reduces Instagram on the web
+        to the people you follow: no ads, no suggestions and no Reels
+        tab.
+      </p>
+      <div class="project-meta">
+        <span><strong>Stack</strong>JavaScript, Userscript, Browser extension, Playwright</span>
+        <span><strong>Role</strong>Personal project</span>
+        <span><strong>Status</strong>Draft · In progress</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="project-body">
+
+      <h2>The idea</h2>
+      <p>
+        <em lang="da">Stille</em> means "quiet" in Danish and German. The
+        project started with a simple wish: to appreciate my time more. I
+        open Instagram to see what my friends are up to, and that takes a
+        few minutes. What comes after is rarely something I chose.
+      </p>
+      <p>
+        The algorithms behind these feeds are very good at their job. They
+        learn what holds our attention and always have the next thing ready,
+        so there is never a natural moment to stop. That keeps us humans
+        stuck, and it is hard to beat with willpower alone.
+      </p>
+      <p>
+        So I would rather change the feed than fight it. Stille keeps the
+        part I value, the people I follow, and gives it an end. When I have
+        seen everything, I'm done, and the rest of the time is mine again.
+        It works on the Instagram website in the browser, not in the app.
+      </p>
+
+      <h2>What it does so far</h2>
+      <ul>
+        <li>Opens the Following feed, newest first, instead of the suggested one.</li>
+        <li>Leaves out posts already seen and posts older than 14 days, so the feed can actually end.</li>
+        <li>Hides ads and suggested posts, and skips ads between stories.</li>
+        <li>Removes the Reels tab, while a reel sent by a friend still opens as a normal post.</li>
+        <li>Keeps the search in Explore, but hides the recommended grid.</li>
+      </ul>
+
+      <h2>How it works</h2>
+      <p>
+        One codebase builds both a userscript for Safari on iPhone and
+        Firefox on Android, and an extension for Chrome and Edge. It runs on
+        the device and sends no data anywhere itself. Seen posts are stored
+        in the browser.
+      </p>
+      <p>
+        Everything that depends on Instagram's page structure is kept in one
+        file, which is the first place to look when the site changes.
+        Playwright tests run against a small imitation of the page, so they
+        can't detect changes to the real site.
+      </p>
+
+      <h2>Status</h2>
+      <p>
+        Stille is still in development and the code is not published yet.
+        This page is a first draft and will grow with the project.
+      </p>
+      <p>
+        This is an unofficial personal project, not affiliated with or
+        endorsed by Instagram or Meta.
+      </p>
+
+      <p>
+        <a class="btn primary" href="../projects.html">← All projects</a>
+      </p>
+
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; width:100%;">
+    <span>© 2026 Lukas Egkher</span>
+    <span>
+      <a href="mailto:lukas@egkher.at">lukas@egkher.at</a> ·
+      <a href="https://github.com/LukasEgkher22" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/lukas-egkher-991844260/" target="_blank" rel="noopener">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
